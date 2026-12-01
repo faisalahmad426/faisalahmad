@@ -189,7 +189,7 @@ var HOB=[['⚽','Futsal','KARTU A','Hobi utamaku! Lari, oper cepat, dan cetak go
 $('#hg').innerHTML=HOB.map(function(h){return'<div class="flip rv" tabindex="0"><div class="in"><div class="pc fr"><div class="ico">'+h[0]+'</div><h3>'+h[1]+'</h3><small>'+h[2]+'</small></div><div class="bk"><p>'+h[3]+'</p></div></div></div>'}).join('');
 $('#skills').innerHTML=HOB.map(function(h){return'<div class="skill"><div><span>'+h[0]+' '+h[1]+'</span><span class="pct">0%</span></div><div class="bar"><b data-w="'+h[4]+'"></b></div></div>'}).join('');
 $$('.flip').forEach(function(f){f.onclick=function(){f.classList.toggle('on')}});
-var GAL=[['faisal1.png','Latihan futsal','Keringat hari ini adalah gol esok hari.'],['faisal2.png','Piala kemenangan','Mimpi besar dimulai dari latihan kecil.'],['faisal3.png','Bersama teman','Tim terbaik dibangun dari kebersamaan.']],gi=0;
+var GAL=[['faisal1.png','Latihan futsal','Keringat hari ini adalah gol esok hari.'],['faisal2.png','Foto Buken','Mimpi besar dimulai dari latihan kecil.'],['faisal3.png','Bersama teman','Tim terbaik dibangun dari kebersamaan.']],gi=0;
 $('#gal').innerHTML=GAL.map(function(g,i){return'<div class="gi rv" data-i="'+i+'" style="background-image:url(\''+g[0]+'\')"><span>'+g[1]+'</span></div>'}).join('');
 function showLb(i){gi=(i+GAL.length)%GAL.length;var g=GAL[gi];$('#lbb').style.backgroundImage='url(\''+g[0]+'\')';$('#lbb').textContent='';$('#lbp').textContent=g[1]+' — '+g[2];$('#lb').classList.add('on')}
 $('#gal').onclick=function(e){var g=e.target.closest('.gi');if(g)showLb(+g.dataset.i)};$('#lc').onclick=function(){$('#lb').classList.remove('on')};$('#lp').onclick=function(){showLb(gi-1)};$('#ln').onclick=function(){showLb(gi+1)};
